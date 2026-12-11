@@ -349,11 +349,11 @@ joptions(missing.convention.codes = c(-99, -98))      # set, echo, no scan
 #> 
 joptions(data.dir = file.path(tempdir(), "Data")) # set save/load folder
 #> Options Settings
-#> Data folder: /tmp/Rtmp2HljPm/Data
+#> Data folder: /tmp/RtmpLTABmu/Data
 #> Run joptions() to see all settings.
 #> 
 #> Created the data folder:
-#>   /tmp/Rtmp2HljPm/Data
+#>   /tmp/RtmpLTABmu/Data
 #> 
                                                   # (created if absent)
 joptions(data.dir = NULL)                         # back to the working directory
@@ -363,11 +363,11 @@ joptions(data.dir = NULL)                         # back to the working director
 #> 
 joptions(output.dir = file.path(tempdir(), "Tables")) # where tables are written
 #> Options Settings
-#> Output folder: /tmp/Rtmp2HljPm/Tables
+#> Output folder: /tmp/RtmpLTABmu/Tables
 #> Run joptions() to see all settings.
 #> 
 #> Created the output folder:
-#>   /tmp/Rtmp2HljPm/Tables
+#>   /tmp/RtmpLTABmu/Tables
 #> 
 joptions(output.dir = NULL)                       # back to the working directory
 #> Options Settings
